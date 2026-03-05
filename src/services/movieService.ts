@@ -1,6 +1,6 @@
 import { MovieSearchResponse, MovieDetail } from '../types/movie';
 
-const API_KEY = 'f765fd64';
+const API_KEY = '110bb606';
 const BASE_URL = 'https://www.omdbapi.com/';
 
 export const searchMovies = async (query: string): Promise<MovieSearchResponse> => {
